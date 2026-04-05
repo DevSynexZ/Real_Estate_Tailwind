@@ -2,7 +2,7 @@ import { PROPERTIES } from "../data/properties";
 import { LEADS } from "../data/leads";
 import { ACTIVITIES } from "../data/pipeline";
 import KPICard from "../components/ui/KPICard";
-import building from "../../public/build.jpg";
+import building from "../assets/build.jpg";
 
 export default function Dashboard({ onNavigate }) {
   // ── DERIVED DATA (important pattern)
