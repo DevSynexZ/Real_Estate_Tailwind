@@ -57,7 +57,7 @@ const Sidebar = ({ activePage, onNavigate, collapsed, onToggleCollapse }) => (
     </nav>
 
     {/* Collapse toggle */}
-    <div className="p-2 border-t border-slate-800">
+    <div className="p-2 mb-20 border-t border-slate-800">
       <button
         onClick={onToggleCollapse}
         className="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl text-sm text-slate-400 hover:bg-slate-800 hover:text-white transition-all duration-150"
