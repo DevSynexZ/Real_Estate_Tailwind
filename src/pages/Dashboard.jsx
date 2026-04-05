@@ -2,6 +2,7 @@ import { PROPERTIES } from "../data/properties";
 import { LEADS } from "../data/leads";
 import { ACTIVITIES } from "../data/pipeline";
 import KPICard from "../components/ui/KPICard";
+import building from "../../public/build.jpg";
 
 export default function Dashboard({ onNavigate }) {
   // ── DERIVED DATA (important pattern)
@@ -14,7 +15,7 @@ export default function Dashboard({ onNavigate }) {
       {/* ── KPI GRID */}
 
       <div className="flex grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 ">
-        <div className="bg-[url('/build.jpg')] bg-cover bg-center bg-fixed rounded-lg">
+        <div className=" bg-cover bg-center bg-fixed rounded-lg" style={{ backgroundImage: `url(${building})` }}>
           <KPICard
             label="Total Properties"
             value={totalProperties}
