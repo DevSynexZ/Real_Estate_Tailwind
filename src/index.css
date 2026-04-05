@@ -1,0 +1,26 @@
+/* These 3 lines are the entire Tailwind setup */
+@tailwind base;
+/* resets browser defaults */
+@tailwind components;
+/* allows @apply in components */
+@tailwind utilities;
+/* generates all utility classes */
+
+/* Import our font from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+/* Apply the font globally */
+* {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Custom scrollbar - keeps the app looking clean */
+::-webkit-scrollbar {
+  width: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #e2e8f0;
+  border-radius: 4px;
+}
+
